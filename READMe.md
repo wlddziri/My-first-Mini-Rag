@@ -13,4 +13,20 @@ Excellent integration with deployment tools and APIs: Packages such as FastAPI, 
 1) Creating a virtual environment in Python 3.11: In the Terminal within VS Code, execute the following command inside your project folder to create an isolated environment (you can name it .venv or mini-rag-app-env): 
 ```bash
 py -3.11 -m venv .venv
+
+## Installation
+
+### Install the required packages
+
+```bash
+$ pip install -r requirements.txt
+```
+
+### Setup the environment variables
+
+```bash
+$ cp .env.example .env
+```
+
+Set your environment variables in the `.env` file. Like `OPENAI_API_KEY` value
 ```
